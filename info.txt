@@ -1,2 +1,3 @@
 Name: Amerah Sweed
 Major: Information Technology
+Git commands: init, add, commit
